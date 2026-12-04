@@ -1,6 +1,12 @@
 # 🧊 FrostGuard
 
 <p align="center">
+  <a href="https://github.com/NhatKyAnhPhan/FrostGuard/releases/download/v1.0.0/app-debug.apk">
+    <img src="docs/screenshots/nuttai.svg" alt="Tải FrostGuard APK cho Android" width="310">
+  </a>
+</p>
+
+<p align="center">
   <b>Quản lý ứng dụng Android gọn gàng hơn.</b><br>
   Đóng băng ứng dụng, theo dõi tài nguyên thiết bị và dọn bộ nhớ nền với Shizuku.
 </p>
