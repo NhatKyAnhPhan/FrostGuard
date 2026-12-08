@@ -1,7 +1,7 @@
 # 🧊 FrostGuard
 
 <p align="center">
-  <a href="https://github.com/NhatKyAnhPhan/FrostGuard/releases/download/v1.0.0/FrostGuard.apk">
+  <a href="https://github.com/NhatKyAnhPhan/FrostGuard/releases/download/v1.0.1/FrostGuard.apk">
     <img src="docs/screenshots/nuttai.svg" alt="Tải FrostGuard APK cho Android" width="310">
   </a>
 </p>
