@@ -22,13 +22,15 @@ FrostGuard là ứng dụng Android viết bằng **Kotlin** và **Jetpack Compo
 
 ## ✨ Tính năng
 
-- **Quản lý ứng dụng:** xem ứng dụng đã cài và ứng dụng hệ thống, tìm theo tên hoặc package.
+- **Quản lý ứng dụng:** xem ứng dụng đã cài và ứng dụng hệ thống, tìm theo tên hoặc package; xem mức hao pin ước tính theo ứng dụng và lọc ứng dụng có tiêu thụ pin.
 - **Đóng băng / rã đông:** điều khiển từng ứng dụng hoặc hàng loạt; có thể force-stop ứng dụng sau khi đóng băng.
 - **Theo dõi thiết bị:** xem CPU, RAM, pin, dung lượng, nhiệt độ và lưu lượng mạng; mở màn hình chi tiết phần cứng và lịch sử CPU.
 - **Dọn bộ nhớ nền:** yêu cầu Shizuku force-stop các ứng dụng nền phù hợp.
 - **Giao diện Compose:** Material 3, cập nhật số liệu định kỳ và hiển thị trạng thái kết nối Shizuku.
 
 > Khả năng đọc một số chỉ số phần cứng phụ thuộc vào thiết bị và phiên bản Android. Giá trị có thể không khả dụng hoặc hiển thị `N/A`.
+>
+> Mức hao pin theo ứng dụng được lấy từ BatteryStats của Android, tính từ lần sạc gần nhất và hiển thị theo mAh. Đây là số liệu ước tính; một số thiết bị/ROM không cung cấp số liệu chi tiết. Hãy thận trọng khi đóng băng ứng dụng hệ thống vì có thể ảnh hưởng đến chức năng của máy.
 
 ## 📱 Ảnh minh họa
 
